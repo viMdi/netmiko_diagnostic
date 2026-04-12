@@ -2,4 +2,4 @@ myvenv/
 __pycache__/
 *.pyc
 .env
-cfg.py
+
